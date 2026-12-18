@@ -1,0 +1,5 @@
+:HL["/software-factory-board/_next/static/chunks/32djnbwqtz4ov.css","style"]
+:HC["/",""]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"self-improvement","h":96,"c":"$Q2"}]]
+0:{"b":"2E2RwVjkFU_Yalb5r6d3w","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
